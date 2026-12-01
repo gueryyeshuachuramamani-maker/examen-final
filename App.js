@@ -1,4 +1,4 @@
-import SocialIcon from './src/components/atoms/SocialIcon';
+import ContactUsPage from './src/pages/ContactUsPage';
 export default function App() {
-  return <SocialIcon name="twitter" color="#1DA1F2" />;
+  return <ContactUsPage />;
 }
